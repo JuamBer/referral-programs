@@ -194,6 +194,40 @@ export const referrals: Referral[] = [
         bgColor: 'bg-blue-50',
         logo: revolutLogo
     },
+    {
+        name: 'Bitpont',
+        category: 'Crypto',
+        link: 'https://www.bitpont.com/referrals/',
+        description: {
+            es: 'Programa de referidos para quienes invitan a otros usuarios a operar en Bitpont.',
+            en: 'A referral program for people who invite others to trade on Bitpont.',
+            it: 'Programma per chi invita altre persone a fare trading su Bitpont.',
+            nl: 'Een programma voor wie anderen uitnodigt om via Bitpont te handelen.',
+            de: 'Empfehlungsprogramm für alle, die andere zum Handel auf Bitpont einladen.',
+            fr: 'Programme de parrainage pour inviter des proches à effectuer des opérations sur Bitpont.',
+            pt: 'Programa de indicação para quem convida outras pessoas a negociar na Bitpont.'
+        },
+        bonus: {
+            es: 'Quien invita recibe el 20 % de las comisiones que Bitpont cobra por operaciones válidas.',
+            en: 'The referrer earns 20% of the fees Bitpont receives on qualifying trades.',
+            it: 'Chi invita riceve il 20% delle commissioni incassate da Bitpont sulle operazioni idonee.',
+            nl: 'De aanbrenger krijgt 20% van de kosten die Bitpont ontvangt voor transacties die meetellen.',
+            de: 'Wer andere einlädt, erhält 20 % der Gebühren, die Bitpont für berechtigte Geschäfte vereinnahmt.',
+            fr: 'Le parrain reçoit 20 % des frais perçus par Bitpont sur les opérations éligibles.',
+            pt: 'Quem indica recebe 20% das taxas que a Bitpont recebe pelas operações elegíveis.'
+        },
+        requirements: {
+            es: ['Firma con tu cartera de Solana para crear tu enlace.', 'La persona invitada debe aceptar el enlace con su cartera antes de operar.', 'Los pagos se revisan manualmente.'],
+            en: ['Sign with a Solana wallet to create your link.', 'The invited wallet must accept the invitation before trading.', 'Payout requests are reviewed manually.'],
+            it: ['Firma con un wallet Solana per creare il tuo link.', 'Chi riceve il link deve accettare l’invito con il proprio wallet prima di fare trading.', 'Le richieste di pagamento vengono verificate manualmente.'],
+            nl: ['Onderteken met een Solana-wallet om je link te maken.', 'De ontvanger moet de uitnodiging vóór het handelen met de eigen wallet accepteren.', 'Uitbetalingsverzoeken worden handmatig gecontroleerd.'],
+            de: ['Signiere mit einer Solana-Wallet, um deinen Link zu erstellen.', 'Eingeladene müssen die Einladung vor dem Handel mit ihrer Wallet annehmen.', 'Auszahlungsanträge werden manuell geprüft.'],
+            fr: ['Signez avec un portefeuille Solana pour créer votre lien.', 'La personne invitée doit accepter le parrainage avec son portefeuille avant toute opération.', 'Les demandes de paiement sont vérifiées manuellement.'],
+            pt: ['Assine com uma carteira Solana para criar seu link.', 'A pessoa convidada deve aceitar o convite com a carteira antes de negociar.', 'Os pedidos de pagamento passam por análise manual.']
+        },
+        color: 'text-indigo-800',
+        bgColor: 'bg-indigo-50'
+    },
 ];
 
 export const categories = [...new Set(referrals.map(r => r.category))];
